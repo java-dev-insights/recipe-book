@@ -16,22 +16,22 @@ hero:
       link: /
     - theme: alt
       text: Dinner
-      link: /dinner/
+      link: /daily/dinner/
 
 features:
   - title: Breakfast
     details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
     icon: 🪐
-    link: /breakfast/
+    link: /daily/breakfast/
     linkText: Check API examples
   - title: Lunch
     details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
     icon:
       dark: /images/alien.png
       light: /images/alien2.png
-    link: /lunch/
+    link: /daily/lunch/
   - title: Dinner
     details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-    link: /dinner/
+    link: /daily/dinner/
 ---
 
